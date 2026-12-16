@@ -15,9 +15,12 @@
   <body>
     <div class="weather-focust">
       <header>
-        <form class="search-form">
+        <form class="search-form" id="search-form">
           <input
+            type="search"
+            placeholder="Enter a city..."
             required
+            id="search-form-input"
             class="search-form-input"
           />
           <input type="submit" value="search" class="search-form-button" />
@@ -26,14 +29,20 @@
       <main>
         <div class="weather-focust-data">
           <div>
-            <h1 class="weather-focust-city">Johannesburg</h1>
+            <h1 class="weather-focust-city" id="city">Johannesburg</h1>
             <p class="weather-focust-details">
               Tuesday 15:14, broken clouds
               <br class="weather-focust-temparature" />
               Humidity: <strong>85%</strong>, Wind: <strong>2.06km/h</strong>
             </p>
           </div>
-          <div>☀️ 12°C</div>
+          <div class="weather-focust-temparature-container">
+            <div class="weather-focust-icon">☀️</div>
+            <div class="weather-focust-temparature-value">
+              12
+              <div class="weather-focust-unit">°C</div>
+            </div>
+          </div>
         </div>
       </main>
 
@@ -50,5 +59,6 @@
         </a>
       </footer>
     </div>
+    <script src="src/index.js"></script>
   </body>
 </html>
