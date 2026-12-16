@@ -6,7 +6,63 @@ body {
   background: white;
   max-width: 600px;
   margin: 45px auto;
-  box-shadow: 0 30px 50px rgba(65, 50, 100, 0.08);
+  box-shadow: 0 30px 50px rgba(90, 23, 246, 0.08);
   border-radius: 16px;
   padding: 30px;
+}
+a {
+  color: #885df1;
+}
+.weather-focust-data {
+  display: flex;
+  justify-content: space-between;
+}
+.weather-focust-city {
+  margin: 0;
+  font-size: 38px;
+  line-height: 48px;
+}
+.weather-focust-details {
+  color: #27214266;
+  font-size: 16px;
+  line-height: 24px;
+  font-weight: 500;
+}
+.weather-focust-details strong {
+  color: #f65282;
+}
+.weather-focust-temparature {
+}
+.search-form-input {
+  background-color: #f9f7fe;
+  border: none;
+  border-radius: 6px;
+  width: 80%;
+  font-size: 16px;
+  padding: 20px;
+}
+main {
+  padding: 30px 0;
+}
+
+header {
+  background-color: #f9f7fe;
+  padding: 0 0 30px 0;
+}
+.search-form-button {
+  background-color: #885df1;
+  border: none;
+  font-size: 16px;
+  padding: 15px 20px;
+  border-radius: 6px;
+  color: white;
+  margin-left: 10px;
+}
+footer {
+  border-top: #f9f7fe;
+  padding: 30px 0 0 0;
+  text-align: center;
+  font-weight: bold;
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.6);
 }
