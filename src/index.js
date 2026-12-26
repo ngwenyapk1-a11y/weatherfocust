@@ -1,12 +1,13 @@
 function refreshWeather(response) {
-  let temparatureElement = document.querySelector("#temparature");
-  temparatureElement.innerHTML = response.data.temparature.current;
+  let temperatureElement = document.querySelector("#temparature");
+  temperatureElement.innerHTML = response.data.temperature.current;
   console.log(response.data);
 }
 
 function searchCity(city) {
   let apiKey = "4a0cd945635t2o82bd314ee4aa945fd0";
   let apiUrl = `https://api.shecodes.io/weather/v1/current?query=${city}&key=${apiKey}&units=metric`;
+  axios.get(apiUrl).then(refreshWeather);
   console.log(apiUrl);
 }
 
@@ -16,7 +17,6 @@ function handleSearchSubmit(event) {
   let cityElement = document.querySelector("#city");
   cityElement.innerHTML = searchInput.value;
   searchCity(searchInput.value);
-  axios.get(apiUrl).then(refreshWeather);
 }
 
 let searchFormElement = document.querySelector("#search-form");
